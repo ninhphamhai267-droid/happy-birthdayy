@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<!-- saved from url=(0227)https://happybirthdaydeargift.vercel.app/?websiteId=686e408eec531b892e97d6b6&zarsrc=1303&utm_source=zalo&utm_medium=zalo&utm_campaign=zalo&gidzl=BHXiKki_UpGk1sLSwY9wEYy2PbNmB2WzCGfb1FWjSsqu2Mm3_YjwRZPOOmdqA7HlCmfY06Bn5YzVxZTpEG -->
+<html lang="vi"><script src="chrome-extension://nimlmejbmnecnaghgmbahmbaddhjbecg/content/location/location.js" id="nimlmejbmnecnaghgmbahmbaddhjbecg"></script><script src="chrome-extension://nimlmejbmnecnaghgmbahmbaddhjbecg/libs/extend-native-history-api.js"></script><script src="chrome-extension://nimlmejbmnecnaghgmbahmbaddhjbecg/libs/requests.js"></script><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Chúc Mừng Sinh Nhật! 🎉</title>
+    <meta name="language" content="zh-CN">
+    <meta name="description" content="Một lời chúc sinh nhật đặc biệt dành cho bạn! Hãy khám phá món quà ý nghĩa này!">
+
+    <!-- Favicon and Icons -->
+    <link rel="icon" href="https://happybirthdaydeargift.vercel.app/image/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://happybirthdaydeargift.vercel.app/image/logo.png">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Chúc Mừng Sinh Nhật! 🎂">
+    <meta property="og:description" content="Một món quà sinh nhật đầy yêu thương đang chờ bạn khám phá! Nhấn để xem lời chúc đặc biệt!">
+    <meta property="og:image" content="https://happybirthdaydeargift.vercel.app/image/logo.png">
+    <!-- <meta property="og:url" content="https://happybirthdaydeargift.vercel.app/?websiteId=686d4ef53c910ba1bee5ec5c"> -->
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Chúc Mừng Sinh Nhật! 🎂">
+    <meta name="twitter:description" content="Một món quà sinh nhật đầy yêu thương đang chờ bạn khám phá! Nhấn để xem lời chúc đặc biệt!">
+    <meta name="twitter:image" content="https://happybirthdaydeargift.vercel.app/image/birthday-gift.jpg">
+
+    <link rel="icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/sun0225SUN/photos/img/20210715233345.png">
+    <link rel="stylesheet" href="./hihe_files/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./hihe_files/css" rel="stylesheet">
+    <link href="./hihe_files/css2" rel="stylesheet">
+    <script src="./hihe_files/firebase-app.js.tải xuống"></script>
+    <script src="./hihe_files/firebase-auth.js.tải xuống"></script>
+<style>
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  #googleLoginBtn:hover {
+    background: #f8f9fa !important;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+  }
+  
+  #googleLoginBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+</style><style>
+        #loadingOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 99999;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        
+        .loading-content {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+        
+        .loading-spinner {
+            width: 30px;
+            height: 30px;
+            border: 4px solid rgba(51, 10, 58, 0.3);
+            border-top: 4px solid #fff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+        
+      .loading-content h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+        font-family: 'Pacifico', Arial, sans-serif;
+    }
+    
+    .loading-content p {
+        font-size: 16px;
+        opacity: 0.8;
+        font-family: 'Pacifico', Arial, sans-serif;
+    }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+    </style></head>
+
+<body class="body--ready" __processed_71a59dc1-f04a-46d4-bcf6-a04ec62eb1f4__="true">
+    <button id="langSwitchBtn" style="position: fixed; top: 20px; right: 150px; z-index: 10000004; padding: 8px 16px; border-radius: 8px; background: rgb(255, 255, 255); color: rgb(34, 34, 34); border: 1px solid rgb(218, 220, 224); cursor: pointer; display: none;">
+        EN/VI
+    </button>
+    <!-- Google Login Button -->
+    <div id="googleAuthContainer" style="position: fixed; top: 20px; left: 20px; z-index: 10003; font-family: Arial, sans-serif; display: none;">
+        <button id="googleLoginBtn" style="
+            display: flex;
+            align-items: center;
+            padding: 8px 12px;
+            background: none;
+            border: 1px solid #dadce0;
+            border-radius: 24px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #3c4043;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        ">
+            <svg width="18" height="18" viewBox="0 0 24 24">
+                <path fill="#4285f4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"></path>
+                <path fill="#34a853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path>
+                <path fill="#fbbc05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"></path>
+                <path fill="#ea4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path>
+            </svg>
+        </button>
+
+        <div id="userInfo" style="
+            display: none;
+            align-items: center;
+            padding: 8px 12px;
+            background: none;
+            border: 1px solid #dadce0;
+            border-radius: 24px;
+            font-size: 14px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        ">
+            <img id="userAvatar" style="
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+                margin-right: 8px;
+            " src="https://happybirthdaydeargift.vercel.app/?websiteId=686e408eec531b892e97d6b6&amp;zarsrc=1303&amp;utm_source=zalo&amp;utm_medium=zalo&amp;utm_campaign=zalo&amp;gidzl=BHXiKki_UpGk1sLSwY9wEYy2PbNmB2WzCGfb1FWjSsqu2Mm3_YjwRZPOOmdqA7HlCmfY06Bn5YzVxZTpEG">
+            <div style="margin-right: 12px;">
+                <div id="userName" style="font-weight: 500; color: #ffffff;"></div>
+                <div id="userEmail" style="font-size: 12px; color: #ffffff;"></div>
+            </div>
+            <button id="logoutBtn" style="padding: 4px 8px; background: none; border: 1px solid #dadce0; border-radius: 4px; font-size: 12px; cursor: pointer; color: #fbfbfc;" data-i18n="logout">Đăng xuất</button>
+        </div>
+    </div>
+
+
+    
+    <canvas id="matrix-rain" style="display: none;" width="1528" height="708"></canvas>
+    <canvas style="position: absolute; width: 100%; height: 100%; z-index: 9999; display: none;" class="canvas" width="1528" height="708"></canvas>
+    <div class="overlay">
+        <div class="stars-container" id="starsContainer" style="display: block;"><div class="star large" style="left: 31.3943%; top: 14.3623%; animation-duration: 2.58836s; animation-delay: 0.0124413s;"></div><div class="star small" style="left: 3.60739%; top: 23.1153%; animation-duration: 2.2582s; animation-delay: 1.09446s;"></div><div class="star large" style="left: 26.2127%; top: 69.4753%; animation-duration: 2.30619s; animation-delay: 0.771597s;"></div><div class="star large" style="left: 29.6167%; top: 10.4739%; animation-duration: 2.19684s; animation-delay: 1.5371s;"></div><div class="star small" style="left: 16.6357%; top: 30.246%; animation-duration: 3.26749s; animation-delay: 1.7845s;"></div><div class="star small" style="left: 48.8706%; top: 30.2212%; animation-duration: 3.2075s; animation-delay: 0.781655s;"></div><div class="star small" style="left: 52.8314%; top: 79.5491%; animation-duration: 3.92168s; animation-delay: 0.836496s;"></div><div class="star large" style="left: 59.0215%; top: 36.0782%; animation-duration: 3.46821s; animation-delay: 0.0845755s;"></div><div class="star medium" style="left: 16.1759%; top: 82.4655%; animation-duration: 2.72925s; animation-delay: 0.297196s;"></div><div class="star large" style="left: 88.2662%; top: 51.8311%; animation-duration: 1.65326s; animation-delay: 0.155582s;"></div><div class="star small" style="left: 6.70582%; top: 26.1222%; animation-duration: 3.31879s; animation-delay: 1.29888s;"></div><div class="star small" style="left: 95.3621%; top: 97.7815%; animation-duration: 1.15886s; animation-delay: 0.174993s;"></div><div class="star medium" style="left: 16.0379%; top: 53.1796%; animation-duration: 2.41935s; animation-delay: 1.71101s;"></div><div class="star small" style="left: 83.2742%; top: 52.5508%; animation-duration: 3.54625s; animation-delay: 1.04896s;"></div><div class="star medium" style="left: 76.1734%; top: 65.8964%; animation-duration: 2.46842s; animation-delay: 1.89967s;"></div><div class="star medium" style="left: 19.9803%; top: 64.8166%; animation-duration: 3.70501s; animation-delay: 1.642s;"></div><div class="star medium" style="left: 94.2258%; top: 21.7645%; animation-duration: 2.22339s; animation-delay: 1.25034s;"></div><div class="star medium" style="left: 51.0352%; top: 58.7488%; animation-duration: 3.6822s; animation-delay: 0.340237s;"></div><div class="star small" style="left: 85.8538%; top: 71.5193%; animation-duration: 3.8355s; animation-delay: 1.50786s;"></div><div class="star medium" style="left: 76.1413%; top: 68.1178%; animation-duration: 1.08883s; animation-delay: 0.632902s;"></div><div class="star medium" style="left: 40.6697%; top: 51.1099%; animation-duration: 3.23592s; animation-delay: 1.57244s;"></div><div class="star medium" style="left: 95.6095%; top: 35.403%; animation-duration: 1.79303s; animation-delay: 1.33339s;"></div><div class="star large" style="left: 68.8461%; top: 39.2753%; animation-duration: 2.37053s; animation-delay: 0.0539048s;"></div><div class="star large" style="left: 36.4583%; top: 41.3878%; animation-duration: 2.50405s; animation-delay: 0.394716s;"></div><div class="star large" style="left: 10.8062%; top: 93.4272%; animation-duration: 3.5274s; animation-delay: 1.70324s;"></div><div class="star medium" style="left: 41.7108%; top: 39.885%; animation-duration: 2.15554s; animation-delay: 1.63603s;"></div><div class="star medium" style="left: 3.53262%; top: 62.2902%; animation-duration: 1.35454s; animation-delay: 0.585758s;"></div><div class="star large" style="left: 8.74187%; top: 92.6289%; animation-duration: 3.70944s; animation-delay: 1.25282s;"></div><div class="star large" style="left: 17.2252%; top: 25.5055%; animation-duration: 2.73763s; animation-delay: 0.235861s;"></div><div class="star large" style="left: 98.7109%; top: 54.3163%; animation-duration: 2.92452s; animation-delay: 0.524455s;"></div><div class="star large" style="left: 9.92869%; top: 17.3101%; animation-duration: 1.63866s; animation-delay: 1.78514s;"></div><div class="star medium" style="left: 65.8934%; top: 49.1049%; animation-duration: 1.29483s; animation-delay: 1.67212s;"></div><div class="star medium" style="left: 17.702%; top: 80.1487%; animation-duration: 1.43039s; animation-delay: 1.80137s;"></div><div class="star medium" style="left: 92.4194%; top: 54.3082%; animation-duration: 2.43271s; animation-delay: 1.6848s;"></div><div class="star small" style="left: 6.41888%; top: 69.0017%; animation-duration: 3.14288s; animation-delay: 1.05284s;"></div><div class="star medium" style="left: 22.7863%; top: 43.008%; animation-duration: 3.80902s; animation-delay: 1.44279s;"></div><div class="star small" style="left: 67.7313%; top: 31.29%; animation-duration: 2.35758s; animation-delay: 1.69109s;"></div><div class="star medium" style="left: 69.7663%; top: 5.48725%; animation-duration: 3.24704s; animation-delay: 0.338391s;"></div><div class="star medium" style="left: 53.6714%; top: 19.7085%; animation-duration: 1.38371s; animation-delay: 1.99608s;"></div><div class="star small" style="left: 26.355%; top: 70.6918%; animation-duration: 3.58279s; animation-delay: 0.907524s;"></div><div class="star large" style="left: 31.3116%; top: 55.0643%; animation-duration: 3.64797s; animation-delay: 1.50668s;"></div><div class="star large" style="left: 94.8256%; top: 42.8355%; animation-duration: 3.89434s; animation-delay: 0.00978222s;"></div><div class="star small" style="left: 73.1252%; top: 34.31%; animation-duration: 3.54882s; animation-delay: 1.39641s;"></div><div class="star medium" style="left: 13.5233%; top: 35.8388%; animation-duration: 3.03771s; animation-delay: 1.63777s;"></div><div class="star large" style="left: 4.33729%; top: 85.2567%; animation-duration: 3.26705s; animation-delay: 0.296446s;"></div><div class="star medium" style="left: 18.9686%; top: 98.3871%; animation-duration: 2.09806s; animation-delay: 1.93272s;"></div><div class="star medium" style="left: 62.7907%; top: 84.2895%; animation-duration: 1.35438s; animation-delay: 1.5361s;"></div><div class="star large" style="left: 49.7792%; top: 66.6459%; animation-duration: 3.8475s; animation-delay: 1.17417s;"></div><div class="star large" style="left: 54.8865%; top: 83.5979%; animation-duration: 3.22268s; animation-delay: 1.01634s;"></div><div class="star large" style="left: 69.8731%; top: 34.2881%; animation-duration: 2.64119s; animation-delay: 0.655262s;"></div><div class="star large" style="left: 15.6329%; top: 18.6799%; animation-duration: 1.37971s; animation-delay: 0.70423s;"></div><div class="star medium" style="left: 59.6345%; top: 76.4798%; animation-duration: 1.90195s; animation-delay: 1.803s;"></div><div class="star large" style="left: 25.5947%; top: 49.3224%; animation-duration: 1.26981s; animation-delay: 0.441154s;"></div><div class="star medium" style="left: 56.8284%; top: 7.43737%; animation-duration: 3.9403s; animation-delay: 0.569867s;"></div><div class="star small" style="left: 54.9755%; top: 88.3571%; animation-duration: 2.59788s; animation-delay: 1.31884s;"></div><div class="star medium" style="left: 3.59375%; top: 56.2803%; animation-duration: 3.02926s; animation-delay: 0.857175s;"></div><div class="star small" style="left: 35.4162%; top: 17.3916%; animation-duration: 1.86207s; animation-delay: 1.77973s;"></div><div class="star large" style="left: 16.8084%; top: 21.9488%; animation-duration: 2.41721s; animation-delay: 1.11677s;"></div><div class="star small" style="left: 22.2059%; top: 11.8621%; animation-duration: 1.19045s; animation-delay: 0.545555s;"></div><div class="star large" style="left: 62.5078%; top: 10.3764%; animation-duration: 2.64197s; animation-delay: 0.616381s;"></div><div class="star small" style="left: 65.1532%; top: 92.4225%; animation-duration: 1.1732s; animation-delay: 1.96813s;"></div><div class="star small" style="left: 35.9817%; top: 85.8198%; animation-duration: 1.99367s; animation-delay: 0.0254036s;"></div><div class="star medium" style="left: 98.0966%; top: 15.2949%; animation-duration: 3.97949s; animation-delay: 0.473049s;"></div><div class="star large" style="left: 50.4111%; top: 6.21183%; animation-duration: 2.42608s; animation-delay: 1.31831s;"></div><div class="star small" style="left: 42.987%; top: 92.7837%; animation-duration: 2.19492s; animation-delay: 1.12105s;"></div><div class="star medium" style="left: 98.5608%; top: 95.2687%; animation-duration: 3.52871s; animation-delay: 1.60936s;"></div><div class="star small" style="left: 81.7269%; top: 70.036%; animation-duration: 1.03649s; animation-delay: 0.340055s;"></div><div class="star medium" style="left: 14.1224%; top: 20.8598%; animation-duration: 1.16174s; animation-delay: 1.38255s;"></div><div class="star small" style="left: 38.7139%; top: 63.2222%; animation-duration: 3.38862s; animation-delay: 0.194034s;"></div><div class="star small" style="left: 17.9523%; top: 6.65623%; animation-duration: 2.79079s; animation-delay: 1.50431s;"></div><div class="star small" style="left: 58.6183%; top: 81.8361%; animation-duration: 1.26108s; animation-delay: 0.950818s;"></div><div class="star small" style="left: 9.56269%; top: 60.6497%; animation-duration: 3.48097s; animation-delay: 1.16229s;"></div><div class="star large" style="left: 30.709%; top: 59.9926%; animation-duration: 1.01489s; animation-delay: 0.461859s;"></div><div class="star small" style="left: 4.92325%; top: 48.7557%; animation-duration: 2.7388s; animation-delay: 0.644066s;"></div><div class="star small" style="left: 8.27497%; top: 85.7641%; animation-duration: 3.5693s; animation-delay: 0.806054s;"></div><div class="star small" style="left: 3.72304%; top: 42.9095%; animation-duration: 1.09147s; animation-delay: 0.447878s;"></div><div class="star small" style="left: 70.9587%; top: 87.5159%; animation-duration: 3.81123s; animation-delay: 0.692196s;"></div><div class="star large" style="left: 59.2785%; top: 3.73178%; animation-duration: 3.09221s; animation-delay: 0.587504s;"></div><div class="star medium" style="left: 36.2074%; top: 49.6649%; animation-duration: 1.69021s; animation-delay: 0.88226s;"></div><div class="star small" style="left: 88.2295%; top: 55.0695%; animation-duration: 2.18658s; animation-delay: 1.14677s;"></div><div class="star medium" style="left: 17.9993%; top: 36.9399%; animation-duration: 2.0835s; animation-delay: 1.72315s;"></div><div class="star large" style="left: 1.97196%; top: 31.1402%; animation-duration: 3.26148s; animation-delay: 1.83922s;"></div><div class="star large" style="left: 4.49608%; top: 38.4808%; animation-duration: 1.95015s; animation-delay: 1.62797s;"></div><div class="star large" style="left: 2.7416%; top: 46.4182%; animation-duration: 3.82444s; animation-delay: 0.199203s;"></div><div class="star medium" style="left: 57.7499%; top: 18.9922%; animation-duration: 3.60941s; animation-delay: 1.83768s;"></div><div class="star large" style="left: 91.137%; top: 5.88622%; animation-duration: 2.13403s; animation-delay: 1.77667s;"></div><div class="star small" style="left: 62.5722%; top: 80.132%; animation-duration: 2.257s; animation-delay: 0.207659s;"></div><div class="star medium" style="left: 47.7997%; top: 31.2039%; animation-duration: 1.75782s; animation-delay: 0.993852s;"></div><div class="star small" style="left: 41.3101%; top: 6.22408%; animation-duration: 2.86362s; animation-delay: 1.38093s;"></div><div class="star small" style="left: 76.2546%; top: 21.9015%; animation-duration: 1.94807s; animation-delay: 1.26376s;"></div><div class="star small" style="left: 52.1603%; top: 63.3972%; animation-duration: 2.22459s; animation-delay: 1.86543s;"></div><div class="star medium" style="left: 43.0688%; top: 23.9939%; animation-duration: 1.50236s; animation-delay: 1.98148s;"></div><div class="star large" style="left: 54.8899%; top: 56.1865%; animation-duration: 1.6943s; animation-delay: 0.615195s;"></div><div class="star medium" style="left: 83.5891%; top: 26.3361%; animation-duration: 2.04593s; animation-delay: 1.52992s;"></div><div class="star small" style="left: 6.23192%; top: 96.3622%; animation-duration: 3.97761s; animation-delay: 1.81541s;"></div><div class="star medium" style="left: 44.8037%; top: 65.2023%; animation-duration: 2.89087s; animation-delay: 1.58253s;"></div><div class="star medium" style="left: 47.7881%; top: 30.3933%; animation-duration: 2.68366s; animation-delay: 1.35462s;"></div><div class="star large" style="left: 38.0968%; top: 70.7148%; animation-duration: 2.71938s; animation-delay: 1.94354s;"></div><div class="star small" style="left: 33.6882%; top: 66.0881%; animation-duration: 2.36315s; animation-delay: 0.0778236s;"></div><div class="star medium" style="left: 78.8706%; top: 11.5267%; animation-duration: 2.94221s; animation-delay: 0.192428s;"></div></div>
+        <img id="gift-image" src="./hihe_files/Cat Love GIF by KIKI.gif" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 10000; max-width: 80%; max-height: 80%; animation: 2s ease-in-out 0s 1 normal none running giftCelebration;">
+        <div class="content-display" id="contentDisplay">
+            <p id="contentText">Happy birthday!. Chúc cậu tuổi mới luôn vui vẻ, miệng luôn mỉm cười, lòng luôn an nhiên, đời luôn hạnh phúc.</p>
+        </div>
+        <div class="firework-container" id="fireworkContainer" style="display: none; opacity: 0;"></div>
+        <div class="book-container show" style="display: block;">
+            <div class="book" id="book" style="display: block; opacity: 1; transform: scale(1) translateY(0px); transition: opacity 0.8s, transform 0.8s;"><div class="page flipped" data-page="0" style="--page-z-index: 5; --page-flipped-z-index: 1;"><div class="page-front"><img src="./hihe_files/birthday-20250709-101214-az2j85.png"></div><div class="page-back"><img src="./hihe_files/birthday-20250709-101215-ikep15.png"></div></div><div class="page flipped" data-page="1" style="--page-z-index: 4; --page-flipped-z-index: 2;"><div class="page-front"><img src="./hihe_files/birthday-20250709-101217-5pjyn3.png"></div><div class="page-back"><img src="./hihe_files/birthday-20250709-101218-gx4tcr.png"></div></div><div class="page flipped" data-page="2" style="--page-z-index: 3; --page-flipped-z-index: 3;"><div class="page-front"><img src="./hihe_files/birthday-20250709-101220-k4x27i.png"></div><div class="page-back"><img src="./hihe_files/birthday-20250709-101222-xblg3r.png"></div></div><div class="page flipped" data-page="3" style="--page-z-index: 2; --page-flipped-z-index: 4;"><div class="page-front"><img src="./hihe_files/birthday-20250709-101224-toyoh0.png"></div><div class="page-back"><img src="./hihe_files/birthday-20250709-101226-x3bbqs.png"></div></div><div class="page flipped" data-page="4" style="--page-z-index: 1; --page-flipped-z-index: 5;"><div class="page-front"><img src="./hihe_files/birthday-20250709-101228-8fjzx2.png"></div><div class="page-back"><img src="./hihe_files/theend.jpg"></div></div></div>
+        </div>
+
+        <button class="music-control playing" id="musicControl" title="Pause Music">⏸</button>
+
+        <button class="settings-button" id="settingsButton" title="Settings" style="display: none;">
+            ⚙
+        </button>
+
+        <!-- Settings hint element -->
+        <div id="settingsHint" class="settings-hint" style="display: none;">
+            <div class="hint-text" data-i18n="settingsHint">ấn vào đây để setting theo ý muốn</div>
+        </div>
+
+        <div id="settingsModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 data-i18n="settings">Cài Đặt Trang Web</h2>
+                    <span class="close">×</span>
+                </div>
+                <div class="modal-body">
+                    <div class="settings-section">
+                        <h3 data-i18n="music">Cài Đặt Âm Thanh</h3>
+                        <div class="form-group">
+                            <label for="backgroundMusic" data-i18n="backgroundMusic">Nhạc Nền:</label>
+                            <select id="backgroundMusic">
+                                <option value="./music/happybirtday_uia.mp3">Happy Birthday</option>
+                                <option value="./music/dunglamtraitimanhdau.mp3">Đừng làm trái tim anh đau</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3 data-i18n="countdown">Cài Đặt Thời Gian</h3>
+                        <div class="form-group">
+                            <label for="countdownTime" data-i18n="countdownTime">Thời Gian Đếm Ngược:</label>
+                            <select id="countdownTime">
+                                <option value="3" data-i18n="sec3">3 giây</option>
+                                <option value="5" data-i18n="sec5">5 giây</option>
+                                <option value="10" data-i18n="sec10">10 giây</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3 data-i18n="matrix">Cài Đặt Hiệu Ứng Mưa Chữ</h3>
+                        <div class="form-group">
+                            <label for="matrixText" data-i18n="matrixText">chữ chính mưa chữ:</label>
+                            <input type="text" id="matrixText" value="HAPPYBIRTHDAY" placeholder="chữ chính mưa chữ:" data-i18n-placeholder="matrixText">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="colorTheme">Chọn màu:</label>
+                            <div class="color-theme-buttons">
+                                <button type="button" class="color-theme-btn active" data-theme="pink">
+                                    <div class="color-preview pink-preview"></div>
+                                    <span data-i18n="pinkTheme">Hồng ngọt ngào</span>
+                                </button>
+                                <button type="button" class="color-theme-btn" data-theme="blue">
+                                    <div class="color-preview blue-preview"></div>
+                                    <span data-i18n="blueTheme">Xanh dương mát mẻ</span>
+                                </button>
+                                <button type="button" class="color-theme-btn" data-theme="purple">
+                                    <div class="color-preview purple-preview"></div>
+                                    <span data-i18n="purpleTheme">Tím mộng mơ</span>
+                                </button>
+                                <button type="button" class="color-theme-btn" data-theme="custom">
+                                    <div class="color-preview custom-preview"></div>
+                                    <span data-i18n="customTheme">Tùy chỉnh màu</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="form-row" id="customColorSection" style="display: none;">
+                            <div class="form-group">
+                                <label for="matrixColor1" data-i18n="matrixColor1">Màu mưa chữ 1:</label>
+                                <input type="color" id="matrixColor1" value="#ff69b4">
+                            </div>
+                            <div class="form-group">
+                                <label for="matrixColor2" data-i18n="matrixColor2">Màu mưa chữ 2:</label>
+                                <input type="color" id="matrixColor2" value="#ff1493">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3 data-i18n="sequence">Cài Đặt chữ chính</h3>
+                        <div class="form-group">
+                            <label for="sequenceText" data-i18n="sequenceText">Nội Dung chữ chính:</label>
+                            <span data-i18n="noteSequence" style="color: rgb(132, 132, 132); font-weight: normal; font-size: 12px; display: block; margin-bottom: 5px;">lưu ý: hãy ngăn cách bằng dấu | để tách từ, không nên để một dòng quá dài</span>
+                            <input type="text" id="sequenceText" value="HAPPY|BIRTHDAY|MY|CUTEE|LITTLE|SWARALI|❤" placeholder="Nội Dung chữ chính:" data-i18n-placeholder="sequenceText">
+                        </div>
+                        <div class="form-group" id="sequenceColorSection" style="display: none;">
+                            <label for="sequenceColor" data-i18n="sequenceColor">Màu chữ chính:</label>
+                            <input type="color" id="sequenceColor" value="#ff69b4">
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3 data-i18n="gift">Cài Đặt Hình Động</h3>
+                        <div class="form-group">
+                            <label for="giftImage" data-i18n="giftImage">Hình Động (tùy chọn):</label>
+                            <select id="giftImage">
+                                <option value="" data-i18n="noGif">Không có</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="enableBook" data-i18n="enableBook">Hiển thị sách:</label>
+                        <select id="enableBook">
+                            <option value="true" data-i18n="on">Bật</option>
+                            <option value="false" data-i18n="off">Tắt</option>
+                        </select>
+                    </div>
+                    <div class="settings-section" id="bookSettingsSection">
+                        <h3 data-i18n="book">Sách kỷ niệm</h3>
+                        <div id="pageConfigs">
+                        </div>
+                        <div class="form-group">
+                            <label for="enableHeart" data-i18n="enableHeart">Hiển thị hiệu ứng trái tim:</label>
+                            <select id="enableHeart">
+                                <option value="true" data-i18n="on">Bật</option>
+                                <option value="false" data-i18n="off">Tắt</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="isSave" data-i18n="isSave">Lưu QR vĩnh viễn:</label>
+                        <input type="checkbox" id="isSave" style="margin-left: 10px;">
+                        <span style="margin-left: 5px; font-size: 12px; color: #666;" data-i18n="saveForeverPrice">(Thêm 20.000đ)</span>
+                    </div>
+                    <div class="settings-p" style="margin-bottom: 12px; background: #fff8e1; color: #b26a00; border-radius: 7px; padding: 10px 14px; font-size: 15px; box-shadow: 0 1px 6px rgba(0,0,0,0.04);">
+                        <div class="settings-p" style="margin-bottom: 4px;">
+                            ⏳ Hạn sử dụng là <b id="expireDate">30 ngày</b>
+                        </div>
+                        <div data-i18n="followNote" class="settings-p">🥰 Hãy <a href="https://www.tiktok.com/@iamtritoan?is_from_webapp=1&amp;sender_device=pc" target="_blank" style="color:#ff0050;font-weight:bold;text-decoration:underline;">follow mình</a> để cập nhật những website mới nhất, nhanh nhất nhé!</div>
+                        <div class="settings-p" data-i18n="notVietnamWarning">Nếu gặp vấn đề hãy nhắn tin qua TikTok<a href="https://www.tiktok.com/@iamtritoan?is_from_webapp=1&amp;sender_device=pc" target="_blank" style="color:#ff0050;font-weight:bold;text-decoration:underline;"> @iamtritoan</a> để được hỗ trợ.</div>
+                    </div>
+                    <button id="applySettings" class="apply-settings-btn" data-i18n="apply">Áp Dụng Cài Đặt</button>
+                </div>
+            </div>
+        </div>
+
+        <audio id="birthdayAudio" loop="" __idm_id__="24577" src="./music/happy-birthday.mp3">
+            <source src="./music/happybirtday_uia.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <div class="copyright" data-i18n="copyright">Website được tạo bởi Hai Ninhh</a></div>
+
+        <div id="orientation-lock" style="display: none;">
+            <div class="phone-icon">
+                <img src="./hihe_files/screen.png" alt="">
+            </div>
+        </div>
+        <!-- Modal Payment-->
+        <div id="paymentModal" style="display:none; position:fixed; top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.5);z-index:99999;">
+            <div style="position:relative; margin: 5% auto; width: 90%; max-width: 800px; background:white; padding:20px; border-radius:10px;">
+                <button onclick="document.getElementById(&#39;paymentModal&#39;).style.display=&#39;none&#39;" style="position:absolute;top:10px;right:10px;">✖</button>
+                <iframe id="paymentIframe" style="width:100%; height:600px; border:none;" src="./hihe_files/saved_resource.html"></iframe>
+            </div>
+        </div>
+        <!-- Nút Full màn hình, chỉ hiện trên Android -->
+        <button id="fullscreenBtn" style="position: fixed; bottom: 20px; right: 20px; z-index: 9009999; padding: 10px 18px; border-radius: 8px; border: none; background: rgb(34, 34, 34); color: rgb(255, 255, 255); font-size: 16px; box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px; cursor: pointer; display: none;">
+            <img style="
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+" src="./hihe_files/full.png" alt="">
+        </button>
+        <script src="./hihe_files/detect-devtools.js.tải xuống"></script>
+        <script type="text/javascript">
+            // Bypass for developers
+            const keyName = 'key';
+            const keyValue = '9ac7ec230e0e4513578f309d6d3579ad';
+
+            // Handle via config
+            DisableDevtool({
+                tkName: keyName,
+                md5: keyValue,
+                interval: '100',
+            });
+        </script>
+        <script src="./hihe_files/lang.js.tải xuống"></script>
+        <script src="./hihe_files/socket.io.min.js.tải xuống"></script>
+        <script src="./hihe_files/api.obf.js.tải xuống"></script>
+        <script src="./hihe_files/auth.obf.js.tải xuống"></script>
+        <script src="./hihe_files/voucher.obf.js.tải xuống"></script>
+        <script src="./hihe_files/settings.js.tải xuống"></script>
+        <script src="./hihe_files/main.js.tải xuống"></script>
+        <script src="./hihe_files/ui.js.tải xuống"></script>
+
+
+</div></body></html>
